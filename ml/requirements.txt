@@ -1,0 +1,11 @@
+torch torchvision torchaudio
+opencv-python numpy pandas
+pytorch-lightning
+albumentations
+ultralytics
+jiwer
+opencv-python
+PyQt5==5.15.9
+labelImg==1.8.6
+tensorflow-cpu==2.10.1
+easyocr

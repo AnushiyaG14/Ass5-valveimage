@@ -1,0 +1,15 @@
+# Root directory of the dataset
+path: D:/Assesment/ASS 5/data/detection
+
+# Train and validation folders (relative to path)
+train: ICDAR2015-train/images
+val: ICDAR2015-train/images
+
+# Number of classes
+nc: 3
+
+# Class names
+names:
+  0: text_region
+  1: table_region
+  2: logo_region

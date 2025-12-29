@@ -1,0 +1,13 @@
+.env
+.env.*
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+frontend/node_modules/
+backend/.env
+backend/.env.*
+frontend/.env
+frontend/.env.*
+data/
+frontend/.nuxt
