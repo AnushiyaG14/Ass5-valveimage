@@ -1,7 +1,7 @@
 import cv2, os
 import numpy as np
 import tensorflow as tf
-#from tensorflow.keras.models import load_model
+from tensorflow.keras.models import load_model
 from ultralytics import YOLO
 
 from app.utils.image_utils import (
